@@ -1,0 +1,56 @@
+<section id="booking" class="py-20 bg-neutral-900 text-white">
+  <div class="max-w-3xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Reserva tu cita</h2>
+
+    <form (submit)="sendToWhatsApp($event)" class="grid gap-6">
+      <input
+        type="text"
+        name="name"
+        placeholder="Nombre"
+        required
+        class="p-4 rounded-lg bg-neutral-800 border border-neutral-700 focus:outline-none focus:border-yellow-500"
+      />
+
+      <input
+        type="tel"
+        name="phone"
+        placeholder="Teléfono"
+        required
+        class="p-4 rounded-lg bg-neutral-800 border border-neutral-700 focus:outline-none focus:border-yellow-500"
+      />
+
+      <select
+        name="service"
+        required
+        class="p-4 rounded-lg bg-neutral-800 border border-neutral-700 focus:outline-none focus:border-yellow-500"
+      >
+        <option value="">Selecciona un servicio</option>
+        <option>Corte clásico</option>
+        <option>Corte + barba</option>
+        <option>Perfilado de barba</option>
+        <option>Corte premium</option>
+      </select>
+
+      <input
+        type="date"
+        name="date"
+        required
+        class="p-4 rounded-lg bg-neutral-800 border border-neutral-700 focus:outline-none focus:border-yellow-500"
+      />
+
+      <input
+        type="time"
+        name="time"
+        required
+        class="p-4 rounded-lg bg-neutral-800 border border-neutral-700 focus:outline-none focus:border-yellow-500"
+      />
+
+      <button
+        type="submit"
+        class="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold py-4 rounded-lg transition"
+      >
+        Reservar cita
+      </button>
+    </form>
+  </div>
+</section>
